@@ -584,4 +584,8 @@ footer {
 	.artcontainer {
 		flex-direction: column;
 	}
+
+	.dropdown:focus-within .dropdown-content {		
+		display: block;
+	}
 }
