@@ -50,7 +50,7 @@ a {
 		letter-spacing: 1px;
 		position: relative;
 		text-align: center;
-		font-size: 1.3rem;
+		font-size: 1.2rem;
 	}
 	
 .sitetitle::before {
@@ -206,7 +206,8 @@ a {
 .arttextcontainer {
 	flex: 1.5;
 	margin-left: 20px;
-	
+	border-left: solid 3px #00000055;
+	padding: 0 10px
 }
 
 .artimage {
@@ -229,6 +230,12 @@ a {
 .arttitle {
 	font-weight: 500;
 	font-size: 0.8rem;
+}
+
+.artheading {
+	font-weight: 500;
+	font-style: oblique;
+	padding-top: 10px;
 }
 
 .artdesc {
